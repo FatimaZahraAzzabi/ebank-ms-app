@@ -11,11 +11,7 @@ import org.springframework.security.web.SecurityFilterChain;
 
 import static org.springframework.security.config.Customizer.withDefaults;
 
-/**
- * Le service est un "resource server" OAuth 2.0 : chaque appel doit porter un jeton
- * Bearer emis par Keycloak. Les droits sont appliques ici (URL) et sur les
- * controleurs (@PreAuthorize) : le front ne decide jamais des droits.
- */
+
 @Configuration
 @EnableMethodSecurity
 public class SecurityConfig {

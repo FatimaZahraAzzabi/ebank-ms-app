@@ -5,11 +5,7 @@ import net.fz.creditservice.entities.CreditRequest;
 import java.math.BigDecimal;
 import java.time.Instant;
 
-/**
- * Evenement publie sur Kafka (JSON). La cle du message Kafka est la reference de la demande.
- * eventId est unique et stable : un meme evenement rejoue garde le meme eventId,
- * ce qui permet aux consommateurs de dedoublonner.
- */
+
 public record CreditEvent(
         String eventId,
         CreditEventType eventType,

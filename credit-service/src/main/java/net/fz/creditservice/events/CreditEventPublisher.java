@@ -8,10 +8,7 @@ import org.springframework.transaction.event.TransactionPhase;
 import org.springframework.transaction.event.TransactionalEventListener;
 import tools.jackson.databind.json.JsonMapper;
 
-/**
- * Publie les evenements Kafka APRES le commit de la transaction : si l'enregistrement
- * en base echoue, aucun evenement n'est emis. La cle Kafka est la reference de la demande.
- */
+
 @Slf4j
 @Component
 public class CreditEventPublisher {
