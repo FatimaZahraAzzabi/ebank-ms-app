@@ -9,7 +9,7 @@ import jakarta.validation.constraints.NotNull;
 import java.math.BigDecimal;
 
 public record CreateCreditRequest(
-        @NotNull(message = "Le montant est obligatoire")
+        @NotNull(message = "Le montant est obligatoire ")
         @DecimalMin(value = "1000", message = "Le montant minimum est de 1 000")
         @DecimalMax(value = "1000000", message = "Le montant maximum est de 1 000 000")
         BigDecimal amount,
