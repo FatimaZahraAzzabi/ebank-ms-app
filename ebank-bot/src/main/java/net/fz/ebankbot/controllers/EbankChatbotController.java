@@ -1,6 +1,5 @@
 package net.fz.ebankbot.controllers;
 
-import net.fz.ebankbot.agents.BankAIAgent;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.MediaType;
 import org.springframework.web.bind.annotation.GetMapping;
