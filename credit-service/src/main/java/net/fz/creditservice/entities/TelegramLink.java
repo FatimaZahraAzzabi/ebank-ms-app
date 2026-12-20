@@ -7,7 +7,6 @@ import lombok.*;
 
 import java.time.Instant;
 
-/** Association chat Telegram <-> identite E-Bank verifiee (sub Keycloak). */
 @Entity
 @Getter
 @Setter

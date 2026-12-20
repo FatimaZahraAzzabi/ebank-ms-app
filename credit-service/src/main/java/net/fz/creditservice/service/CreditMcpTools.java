@@ -14,15 +14,7 @@ import java.math.BigDecimal;
 import java.util.List;
 import java.util.Optional;
 
-/**
- * Outils MCP appeles par le chatbot Telegram. L'endpoint /mcp est reserve au role BOT
- * (compte de service du bot). L'identite du client n'est JAMAIS deduite du texte du LLM :
- * le bot fournit le chatId reel recu de Telegram, et le service retrouve le client verifie
- * grace a l'association creee depuis Angular.
- *
- * Les erreurs metier sont renvoyees dans le resultat (success=false + errorCode) afin que
- * le bot affiche un message clair au client.
- */
+
 @Slf4j
 @Component
 @RequiredArgsConstructor

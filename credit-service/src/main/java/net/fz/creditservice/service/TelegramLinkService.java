@@ -24,7 +24,6 @@ public class TelegramLinkService {
     private final TelegramLinkCodeRepository codeRepository;
     private final TelegramLinkRepository linkRepository;
 
-    /** Appele depuis Angular (client authentifie) : genere un code a usage unique valable 10 minutes. */
     @Transactional
     public TelegramLinkCode generateCode(String customerSub, String customerUsername) {
         codeRepository.deleteByCustomerSub(customerSub);
@@ -40,7 +39,6 @@ public class TelegramLinkService {
                 .build());
     }
 
-    /** Appele par le chatbot (via MCP) quand le client envoie /link CODE dans Telegram. */
     @Transactional
     public TelegramLink link(long chatId, String rawCode) {
         String code = rawCode == null ? "" : rawCode.trim().toUpperCase();

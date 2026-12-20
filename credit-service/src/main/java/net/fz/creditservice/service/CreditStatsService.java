@@ -11,7 +11,6 @@ import java.time.Duration;
 import java.time.LocalDate;
 import java.util.List;
 
-/** Les deux canaux (Angular, Telegram) alimentent la meme table : memes indicateurs. */
 @Service
 @RequiredArgsConstructor
 public class CreditStatsService {

@@ -7,7 +7,6 @@ import lombok.*;
 
 import java.time.Instant;
 
-/** Code a usage unique genere depuis une session Angular authentifiee. */
 @Entity
 @Getter
 @Setter
